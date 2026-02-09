@@ -1,0 +1,109 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to right, #89f7fe, #66a6ff);
+    font-family: "Segoe UI", sans-serif;
+    color: #2c3e50;
+}
+
+.book-section {
+    max-width: 800px;
+    margin: 4rem auto;
+    padding: 3rem 2rem;
+    background-color: #ffffffee;
+    border-radius: 20px;
+    box-shadow: 0 6px 30px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.book-section h1 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: #34495e;
+}
+
+#bookname {
+    width: 60%;
+    padding: 0.9rem 1rem;
+    font-size: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+    transition: all 0.3s ease;
+}
+
+#bookname:focus {
+    outline: none;
+    border-color: #3498db;
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+}
+
+#searchbutton {
+    padding: 0.9rem 1.5rem;
+    font-size: 1rem;
+    background-color: #2980b9;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.3s;
+    margin-left: 0.5rem;
+}
+
+#searchbutton:hover {
+    background-color: #1f6391;
+}
+
+#bookResults {
+    max-width: 1000px;
+    margin: 3rem auto;
+    padding: 0 1rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.card {
+    background-color: #f8f9fa;
+    border-radius: 15px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.card img {
+    max-width: 100px;
+    margin: 1rem auto;
+    display: block;
+    border-radius: 5px;
+}
+
+.card h3 {
+    margin: 0.5rem 0;
+    font-size: 1.2rem;
+}
+
+.card p {
+    font-size: 0.95rem;
+    line-height: 1.4;
+    color: #555;
+}
+
+.card a {
+    display: inline-block;
+    margin-top: 0.8rem;
+    text-decoration: none;
+    color: #3498db;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.card a:hover {
+    color: #1f6391;
+}

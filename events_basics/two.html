@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Chai aur code</h1>
+    <button type="button" id="stop">Stop</button>
+</body>
+<script>
+    /*
+    here hi will print first but hitesh will print after 2s due to the setTimeout() function 
+    making the code async 
+    */
+    const changeMe = setTimeout(function(){ // does the work after the time entered in it
+        console.log('hitesh')
+        document.querySelector('h1').innerText = 'best series'
+    }, 2000)
+    console.log('hi') 
+
+    /*
+     clearTimeout takes a reference of the setTimeout and stops the setTimeout if needed
+    */
+    document.querySelector('button').addEventListener('click',function(){
+        clearTimeout(changeMe)
+        console.log('stopped')
+    })
+</script>
+</html>

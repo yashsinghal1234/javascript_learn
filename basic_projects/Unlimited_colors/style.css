@@ -1,0 +1,43 @@
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    padding-top: 5rem;
+    background-color: rgb(94,90,244);
+    transition: background-color 0.5s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .cont{
+    background-color: aliceblue;
+    width: 70vh;
+    height: auto;
+    padding: 2rem;
+    border-radius: 2rem;
+    box-shadow: 10px 5px 5px;
+  }
+
+  button {
+    padding: 10px 20px;
+    margin: 10px;
+    font-size: 1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+
+  #start {
+    background-color: green;
+    color: white;
+    padding: 1rem;
+    font-size: 1.2rem;
+  }
+
+  #stop {
+    background-color: red;
+    color: white;
+    padding: 1rem;
+    font-size: 1.2rem;
+  }

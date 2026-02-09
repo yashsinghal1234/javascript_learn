@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events with Chai aur code</title>
+</head>
+<body style="background-color: #414141; color: aliceblue;">
+    <h2>Amazing images</h2>
+    <div>
+        <ul id="images">
+            <li><img src="" alt="photoshop" id="photoshop" width="200px"></li>
+            <li><img src="" alt="japan" id="japan" width="200px"></li>
+            <li><img src="" alt="river" id="river" width="200px"></li>
+            <li><a style="color: aliceblue;"href="www.google.com" id="google">Google</a></li>
+        </ul>
+    </div>
+</body>
+<script>
+    // this approach is not right it as onclick doesn't give information properly which is not good for large scale projects
+    // document.getElementById('japan').onclick = function(){
+    //     alert('japan clicked')
+    // }
+
+    // we use the eventlistner for this
+
+    /*
+    bubbling is when the event is triggered on the child element and it bubbles up to the parent element
+    capturing is when the event is triggered on the parent element and it captures down to the child element
+    */
+    document.getElementById('japan').addEventListener('click', function(e){
+        //console.log(e)
+        //alert('japan clicked')
+        //e.stopPropagation()  // stop the event from bubbling up
+    },false) // false is event bubbling from event propogation
+    
+    // Type, Timestamp, DefaultPrevented, Target, toElement, srcELement, currentTarget, clientX, clientY, screenX, screenY, altKey, ctrlKey, shiftKey, KeyCode
+
+    document.getElementById('images').addEventListener('click',function(){
+        //alert('click inside ul')
+    })
+
+    document.getElementById('google').addEventListener('click',function(e){
+        e.preventDefault()
+        e.stopPropagation()
+        console.log(e.defaultPrevented)
+    })
+
+    document.getElementById('images').addEventListener('click',function(e){
+        e.preventDefault()
+        console.log(e.target) // it will give the img tag which is clicked
+        // but to remove the img we also need to remove the li tag also 
+        console.log(e.target.parentNode) //bcz it is the parent of the img tag
+
+        // when we will click the element it will be removed but when we will click the list bulletin whole list will be deleted which is wrong
+        // so to stop that we need to apply some strict checks
+        // here we use tagName that will give us the name of the tag that is being pressed 
+        // now if we press the bulletin nothing happened
+        if(e.target.tagName === 'IMG'){
+            let removeit = e.target.parentNode
+            removeit.remove()
+        } 
+    })
+
+</script>
+</html>

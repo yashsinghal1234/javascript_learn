@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Start should change the background color every second</h1>
+    <button type="button" id="start">Start</button>
+    <button type="button" id="stop">Stop</button>
+</body>
+<script>
+    /*
+    setInterval() takes two input one is time after which function should repeat and second will be reference or function 
+    we can also give a third parameter that will be the parameter of the function
+    */
+
+   const name = function(str){
+    console.log(`${str}`)
+   }
+
+   const stopint = setInterval(name,1000,'yash')
+
+   clearInterval(stopint)
+</script>
+</html>

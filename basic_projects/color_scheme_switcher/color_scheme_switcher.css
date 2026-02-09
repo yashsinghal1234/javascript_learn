@@ -1,0 +1,110 @@
+/* Reset defaults */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    transition: background-color 0.4s ease;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    min-height: 100vh;
+    background-color: #f0f0f0;
+  }
+  
+  /* Navigation Bar */
+  nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 1rem;
+    background-color: #eae9e9;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  nav a {
+    text-decoration: none;
+    color: #333;
+    border: 2px solid #333;
+    padding: 0.6rem 1.2rem;
+    margin: 0.5rem;
+    border-radius: 8px;
+    transition: 0.3s ease;
+    font-weight: bold;
+    min-width: 100px;
+    text-align: center;
+  }
+  
+  nav a:hover {
+    background-color: #333;
+    color: white;
+  }
+  
+  nav a[aria-current="page"] {
+    background-color: #e2e2e2;
+  }
+  
+  /* Main Canvas */
+  .canvas {
+    margin: 5rem auto;
+    width: 90%;
+    max-width: 800px;
+    text-align: center;
+  }
+  
+  .canvas h1 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: #212121;
+  }
+  
+  /* Color Buttons */
+  .button {
+    height: 100px;
+    width: 100px;
+    border: 3px solid #00000080;
+    display: inline-block;
+    border-radius: 12px;
+    margin: 0.8rem;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+  }
+  
+  .button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Individual Colors */
+  #grey {
+    background-color: grey;
+  }
+  #white {
+    background-color: white;
+  }
+  #yellow {
+    background-color: #f5d742;
+  }
+  #blue {
+    background-color: #3498db;
+  }
+  #purple {
+    background-color: #9b59b6;
+  }
+  
+  .canvas h2 {
+    font-size: 1.4rem;
+    margin-top: 2.5rem;
+    color: #444;
+  }
+  
+  .canvas h2 span {
+    display: block;
+    margin-top: 0.4rem;
+    color: #666;
+    font-weight: normal;
+    font-size: 1rem;
+  }
+  

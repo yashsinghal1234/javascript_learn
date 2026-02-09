@@ -1,0 +1,36 @@
+<!-- this is how in older times when react was newly launched we use to work with it using bind but now we don't need it -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>React</title>
+</head>
+<body>
+    <button>Button clicked</button>
+</body>
+<script>
+    class React{
+        constructor(){
+            this.library = "React"
+            this.server = "https://localhost:300"
+
+            //requirement
+            document.querySelector("button").addEventListener('click',this.handleClick.bind(this))
+        }
+        /*
+            here we have this as button refernece but the problem is that the this.server is not working
+            but we have write the .bind() above which holds in the eventlistener along with the function reference and here we want to 
+            have the class React as value of the this not the button that's why e have written in it 
+        */
+        handleClick(){
+            console.log("button clicked")
+            console.log(this)
+            console.log(this.server)
+        }
+    }
+
+    const app  = new React()
+</script>
+</html>

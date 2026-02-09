@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chai aur code | DOM</title>
+</head>
+<body style="color: white; background-color: #212121;">
+    <ul class="language">
+        <li>javascript</li>
+    </ul>
+</body>
+<script>
+    // function to add a value
+    // in this method we traversing the whole tree wwhich is not ideal
+    function addLanguage(langName){
+        let li = document.createElement('li')
+        li.innerHTML = langName
+        document.querySelector('.language').appendChild(li)
+    }
+    addLanguage('python')
+    addLanguage('typescript')
+
+    // here is a optimized way
+     function addoptiLanguage(langName){
+        let li = document.createElement('li')
+        li.appendChild(document.createTextNode(langName))
+        document.querySelector('.language').appendChild(li)
+    }
+    addoptiLanguage('golang')
+
+    //to edit
+    const secondlang = document.querySelector('li:nth-child(2)')
+    //secondlang.innerHTML = 'Mojo'
+    const newli = document.createElement('li')
+    newli.appendChild(document.createTextNode("Mojo"))
+    secondlang.replaceWith(newli)
+
+    // edit
+    const firstlang = document.querySelector('li:first-child')
+    const newli2 = document.createElement('li')
+    newli2.appendChild(document.createTextNode("Typescript"))
+    firstlang.replaceWith(newli2)
+
+    // other method to edit
+    // firstlang.outerHTML = '<li>Typescript</li>'
+
+    //remove
+    const lastlang = document.querySelector('li:last-child')
+    lastlang.remove()
+</script>
+</html>

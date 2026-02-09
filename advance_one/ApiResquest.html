@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body style="background-color: black"></body>
+  <script>
+    const xhr = new XMLHttpRequest()
+    xhr.open('GET', 'https://api.github.com/users/yashsinghal123')
+    xhr.onreadystatechange = function () {
+        console.log(xhr.readyState)
+        if(xhr.readyState === 4){
+          /* most of the time the data we get from url is in string data type so we need to make it object or JSON to access
+           the inside properties*/
+            console.log((JSON.parse(this.responseText)).followers)
+        }
+    }
+    xhr.send()
+  </script>
+</html>
